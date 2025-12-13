@@ -60,7 +60,7 @@ University of Kalyani
 
 <tr>
 <td>
-<img src="https://upload.wikimedia.org/wikipedia/en/1/1f/GCETTB_logo.png" width="70"/>
+<img src="https://github.com/ARNAB-AC-DESIGN/ARNAB-AC-DESIGN/blob/main/Government_College_of_Engineering_%26_Textile_Technology_logo.jpg" width="70"/>
 </td>
 <td>
 <b>B.Tech Textile Technology</b><br>
