@@ -14,11 +14,59 @@
 ---
 
 ## 🧠 Professional Summary
-A **multi-disciplinary technologist** from **Kolkata, India**, with strong academic and practical grounding in  
-**Computer Science, Data Science, Machine Learning, and Engineering**.
+A multi-disciplinary technologist based in Kolkata, India, with a strong academic foundation spanning Computer Science, Data Science, Machine Learning, and Engineering.
 
-I work at the intersection of **AI, software development, and applied analytics**,  
-with experience in **Android development**, **data-driven systems**, and **ML experimentation**.
+I work at the convergence of AI, software development, and applied analytics, with hands-on experience in Android application development, data-driven systems, and machine learning experimentation. My background combines rigorous computer science training with engineering problem-solving, enabling me to design scalable, intelligent, and practical solutions across domains.
+
+🎓 Education
+St. Xavier’s College (Autonomous), Kolkata
+
+M.Sc. Computer Science (University of Calcutta)
+2022 – 2024
+Activities & Societies: Exabyte’24
+
+Key Focus Areas & Skills:
+Machine Learning, Artificial Intelligence, Deep Learning (CNN, RNN, LSTM), Data Mining, Digital Image Processing, Cloud Computing (AWS), Software Development, Statistical Data Analysis, Compiler Design, Computer Networks, Database Systems (SQL, PL/SQL), Java, Python, C/C++, JavaScript, Web Technologies, IoT, Cloud Infrastructure.
+
+Kalyani Mahavidyalaya (University of Kalyani)
+
+B.Sc. Computer Science
+2019 – 2022
+Grade: 8 / 10
+Activities & Societies: Web Development & Design
+
+Key Focus Areas & Skills:
+Data Structures & Algorithms, Web Development (HTML, CSS, JavaScript, PHP), Back-end Development, SQL, Software Engineering, Java, C/C++, Android Studio, Responsive Web Design, AWS basics, Testing & Debugging.
+
+Government College of Engineering & Textile Technology, Berhampore (GCETTB)
+
+B.Tech in Textile Technology (MAKAUT / WBUT)
+2021 – 2025
+Grade: 8 / 10
+
+Core Learning Areas:
+Yarn Manufacturing (Blowroom, Carding, Drawframe, Speed Frame, Ring Frame), Textile Testing, Fabric Manufacturing, Dyeing & Colouration, Fabric & Yarn Testing, Textile Machinery, Basic Electronics, Microcontrollers (8051), Engineering Economics, Theory of Machines.
+
+Kalyani Central Model School (KCMS)
+
+Higher Secondary (Science)
+2017 – 2019
+Grade: A+
+Activities & Societies: Sports Teams, Theatre Club
+
+St. Stephen’s School, Dum Dum
+
+ICSE – Secondary Examination
+2015 – 2017
+Grade: A+
+Activities & Societies: Sports, Theatre Club, Debate
+
+Convent of Jesus & Mary (CJM), Ranaghat
+
+Middle School – General Studies
+2007 – 2015
+Grade: A+
+Activities & Societies: Sports, Extra-curricular Activities
 
 ---
 
