@@ -142,7 +142,7 @@ Database Design, Cloud Deployment, Version Control, System Administration
 </p>
 
 <p align="center">
-  <img width="100%" src="https://github-readme-activity-graph.vercel.app/graph?username=ARNAB-AC-DESIGN&theme=github-dark&hide_border=true" />
+  <img src="https://github-readme-activity-graph.vercel.app/graph?username=ARNAB-AC-DESIGN&bg_color=0d1117&color=0A66C2&line=0A66C2&point=FFFFFF&hide_border=true" />
 </p>
 
 ---
