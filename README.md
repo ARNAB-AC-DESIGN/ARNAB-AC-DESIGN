@@ -49,7 +49,7 @@ University of Calcutta — <i>2024</i>
 
 <tr>
 <td>
-<img src="https://upload.wikimedia.org/wikipedia/en/9/95/University_of_Kalyani_logo.png" width="70"/>
+<img src="https://github.com/ARNAB-AC-DESIGN/ARNAB-AC-DESIGN/blob/main/km.png" width="70"/>
 </td>
 <td>
 <b>B.Sc. Computer Science</b><br>
