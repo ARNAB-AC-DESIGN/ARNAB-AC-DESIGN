@@ -2,7 +2,7 @@
 <h1 align="center">👋 Hi, I'm Arnab Chakraborty</h1>
 
 <h3 align="center">
-Multi-Disciplinary Engineer | AI/ML Practitioner | Data Scientist | Textile Technologist
+Multi-Disciplinary Engineer · AI/ML Practitioner · Data Scientist · Textile Technologist
 </h3>
 
 <p align="center">
@@ -16,136 +16,122 @@ Multi-Disciplinary Engineer | AI/ML Practitioner | Data Scientist | Textile Tech
   <img src="https://img.shields.io/badge/Status-Open%20for%20Collaboration-brightgreen" />
 </p>
 
----
+<hr/>
 
 ## 🧠 Professional Summary
-I am a **multi-disciplinary engineer** with expertise spanning **Data Science, Machine Learning, Software Development, and Textile Engineering**. My work focuses on building **intelligent, data-driven systems** that combine **AI algorithms**, **software engineering**, and **manufacturing process understanding** to solve complex real-world problems.
+I am a **multi-disciplinary engineer** working across **Data Science, Machine Learning, Software Development, and Textile Engineering**. My work focuses on building **intelligent, data-driven systems** that integrate **AI algorithms**, **software engineering**, and **manufacturing process understanding** to solve complex real-world problems.
 
-I bring a unique perspective by integrating **programming and analytics skills** with **industrial and textile manufacturing knowledge**, enabling me to design **scalable, practical, and impactful solutions** across technology and production-oriented domains.
+By combining **programming and analytics expertise** with **industrial and textile manufacturing knowledge**, I design **scalable, practical, and impactful solutions** at the intersection of technology and production systems.
 
----
+<hr/>
 
 ## 🎓 Academic Background
 
 <table>
 <tr>
-<td width="80">
-<img src="https://github.com/ARNAB-AC-DESIGN/ARNAB-AC-DESIGN/blob/main/kulogo.png" width="60"/>
-</td>
+<td width="70"><img src="https://github.com/ARNAB-AC-DESIGN/ARNAB-AC-DESIGN/blob/main/kulogo.png" width="55"/></td>
 <td>
 <b>M.Sc. Data Science</b><br>
 University of Kalyani<br>
 <i>2024 – 2026</i><br>
-ML Algorithms, Statistical Modeling, Big Data Analytics
+<span>ML Algorithms · Statistical Modeling · Big Data Analytics</span>
 </td>
 </tr>
 
 <tr>
-<td>
-<img src="https://github.com/ARNAB-AC-DESIGN/ARNAB-AC-DESIGN/blob/main/sxc.png" width="60"/>
-</td>
+<td><img src="https://github.com/ARNAB-AC-DESIGN/ARNAB-AC-DESIGN/blob/main/sxc.png" width="55"/></td>
 <td>
 <b>M.Sc. Computer Science</b><br>
 St. Xavier’s College (Autonomous), Kolkata<br>
 University of Calcutta — <i>2024</i><br>
-AI, Deep Learning, Computer Vision, Cloud Computing
+<span>AI · Deep Learning · Computer Vision · Cloud Computing</span>
 </td>
 </tr>
 
 <tr>
-<td>
-<img src="https://github.com/ARNAB-AC-DESIGN/ARNAB-AC-DESIGN/blob/main/km.png" width="60"/>
-</td>
+<td><img src="https://github.com/ARNAB-AC-DESIGN/ARNAB-AC-DESIGN/blob/main/km.png" width="55"/></td>
 <td>
 <b>B.Sc. Computer Science</b><br>
 Kalyani Mahavidyalaya, University of Kalyani<br>
-Programming Fundamentals, Databases, Web Technologies
+<span>Programming Fundamentals · Databases · Web Technologies</span>
 </td>
 </tr>
 
 <tr>
-<td>
-<img src="https://github.com/ARNAB-AC-DESIGN/ARNAB-AC-DESIGN/blob/main/Government_College_of_Engineering_%26_Textile_Technology_logo.jpg" width="60"/>
-</td>
+<td><img src="https://github.com/ARNAB-AC-DESIGN/ARNAB-AC-DESIGN/blob/main/Government_College_of_Engineering_%26_Textile_Technology_logo.jpg" width="55"/></td>
 <td>
 <b>B.Tech Textile Technology</b><br>
 GCETT Berhampore, MAKAUT (WBUT)<br>
-Manufacturing Processes, Quality Control, Textile Testing
+<span>Manufacturing Processes · Quality Control · Textile Testing</span>
 </td>
 </tr>
 </table>
 
----
+<hr/>
 
 ## 🔭 Current Focus
 - 🤖 Machine Learning & Applied Data Science  
 - 📱 Android & Full-Stack Web Development  
-- 🧵 Textile Manufacturing, Testing & Process Understanding  
-- 📊 Data analysis, modeling & experimentation  
-- 👯 Open to collaboration on **AI / Data / Smart Manufacturing projects**
+- 🧵 Textile Manufacturing, Testing & Process Analysis  
+- 📊 Data modeling, experimentation & analytics  
+- 👯 Open to **AI · Data · Smart Manufacturing collaborations**
 
----
+<hr/>
 
 ## 🧠 Programming Languages
 <p align="center">
   <img src="https://skillicons.dev/icons?i=python,java,c,cpp,php,js" />
 </p>
 
----
+<hr/>
 
 ## 🧠 AI / Machine Learning & Data Science
 <p align="center">
   <img src="https://skillicons.dev/icons?i=tensorflow,pytorch,sklearn,numpy,pandas,jupyter,opencv" />
 </p>
 
-**Expertise:**  
-Machine Learning Algorithms, Predictive Modeling, Statistical Analysis, Neural Networks, Computer Vision, Data Visualization, Experimental Design
+<p align="center">
+Machine Learning · Predictive Modeling · Statistical Analysis · Neural Networks · Computer Vision · Data Visualization
+</p>
 
----
+<hr/>
 
 ## 💻 Application & Web Development
 <p align="center">
   <img src="https://skillicons.dev/icons?i=androidstudio,react,nodejs,html,css" />
 </p>
 
-**Expertise:**  
-Android Applications, Full-Stack Development, REST APIs, Software Architecture, System Design
+<p align="center">
+Android Applications · Full-Stack Development · REST APIs · Software Architecture · System Design
+</p>
 
----
+<hr/>
 
 ## 🧵 Textile Engineering & Manufacturing
 <p align="center">
-  <b>
-    Blowroom · Carding · Drawframe · Speed Frame · Ring Frame ·  
-    Yarn Formation · Fabric Manufacturing · Textile Testing ·  
-    Dyeing & Colouration · HT-HP Dyeing · Fabric & Yarn Properties ·  
-    Crease · Drape · Aesthetics · Textile Machinery
-  </b>
+Blowroom · Carding · Drawframe · Speed Frame · Ring Frame · Yarn Formation · Fabric Manufacturing · Textile Testing · Dyeing & Colouration · HT-HP Dyeing · Fabric Properties · Crease · Drape · Textile Machinery
 </p>
 
----
+<hr/>
 
 ## 🗄️ Databases & Infrastructure
 <p align="center">
   <img src="https://skillicons.dev/icons?i=mysql,mongodb,aws,linux,git" />
 </p>
 
-**Expertise:**  
-Database Design, Cloud Deployment, Version Control, System Administration
+<p align="center">
+Database Design · Cloud Deployment · Version Control · System Administration
+</p>
 
----
+<hr/>
 
 ## 📈 GitHub Analytics
 <p align="center">
-  <img width="49%" src="https://github-readme-stats.vercel.app/api?username=ARNAB-AC-DESIGN&show_icons=true&theme=github_dark&hide_border=true" />
-  <img width="49%" src="https://github-readme-streak-stats.herokuapp.com/?user=ARNAB-AC-DESIGN&theme=github-dark&hide_border=true" />
+  <img width="48%" src="https://github-readme-stats.vercel.app/api?username=ARNAB-AC-DESIGN&show_icons=true&theme=github_dark&hide_border=true" />
+  <img width="48%" src="https://github-readme-streak-stats.herokuapp.com/?user=ARNAB-AC-DESIGN&theme=github-dark&hide_border=true" />
 </p>
 
-<p align="center">
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=ARNAB-AC-DESIGN&bg_color=0d1117&color=0A66C2&line=0A66C2&point=FFFFFF&hide_border=true" />
-</p>
-
----
+<hr/>
 
 ## 📂 Portfolio & Resume
 <p align="center">
@@ -157,11 +143,11 @@ Database Design, Cloud Deployment, Version Control, System Administration
   </a>
 </p>
 
----
+<hr/>
 
 ## 🤝 Collaboration & Contact
 <p align="center">
-  <b>Open to:</b> Research Collaborations · Industry Projects · Technical Consulting · Innovative Startups
+Research Collaborations · Industry Projects · Technical Consulting · Innovative Startups
 </p>
 
 <p align="center">
@@ -176,12 +162,12 @@ Database Design, Cloud Deployment, Version Control, System Administration
   </a>
 </p>
 
----
+<hr/>
 
 <p align="center">
-  <i>
-  “Engineering is not just about solving problems—it's about understanding systems, predicting behaviors, and building intelligent solutions that bridge theory with practice.”
-  </i>
+<i>
+“Engineering is not just about solving problems — it's about understanding systems, predicting behavior, and building intelligent solutions that bridge theory with practice.”
+</i>
 </p>
 
 <p align="center">
