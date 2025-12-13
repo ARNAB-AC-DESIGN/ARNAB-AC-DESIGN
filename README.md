@@ -38,7 +38,7 @@ University of Kalyani <br>
 
 <tr>
 <td>
-<img src="https://upload.wikimedia.org/wikipedia/en/6/6a/St._Xavier%27s_College%2C_Kolkata_Logo.png" width="70"/>
+<img src="https://github.com/ARNAB-AC-DESIGN/ARNAB-AC-DESIGN/blob/main/sxc.png" width="70"/>
 </td>
 <td>
 <b>M.Sc. Computer Science</b><br>
