@@ -27,7 +27,7 @@ with experience in **Android development**, **data-driven systems**, and **ML ex
 <table>
 <tr>
 <td width="80">
-<img src="https://upload.wikimedia.org/wikipedia/en/9/95/University_of_Kalyani_logo.png" width="70"/>
+<img src="[https://upload.wikimedia.org/wikipedia/en/9/95/University_of_Kalyani_logo.png](https://en.wikipedia.org/wiki/University_of_Kalyani#/media/File:University_of_Kalyani_Logo.svg)" width="70"/>
 </td>
 <td>
 <b>M.Sc. Data Science</b><br>
