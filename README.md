@@ -14,59 +14,9 @@
 ---
 
 ## 🧠 Professional Summary
-A multi-disciplinary technologist based in Kolkata, India, with a strong academic foundation spanning Computer Science, Data Science, Machine Learning, and Engineering.
+I work across **Machine Learning, Data Science, and Software Development**, with hands-on experience in building **data-driven systems**, **Android applications**, and **intelligent software solutions**. My work involves applying **machine learning algorithms**, **statistical analysis**, and **programming techniques** to solve real-world problems.
 
-I work at the convergence of AI, software development, and applied analytics, with hands-on experience in Android application development, data-driven systems, and machine learning experimentation. My background combines rigorous computer science training with engineering problem-solving, enabling me to design scalable, intelligent, and practical solutions across domains.
-
-🎓 Education
-St. Xavier’s College (Autonomous), Kolkata
-
-M.Sc. Computer Science (University of Calcutta)
-2022 – 2024
-Activities & Societies: Exabyte’24
-
-Key Focus Areas & Skills:
-Machine Learning, Artificial Intelligence, Deep Learning (CNN, RNN, LSTM), Data Mining, Digital Image Processing, Cloud Computing (AWS), Software Development, Statistical Data Analysis, Compiler Design, Computer Networks, Database Systems (SQL, PL/SQL), Java, Python, C/C++, JavaScript, Web Technologies, IoT, Cloud Infrastructure.
-
-Kalyani Mahavidyalaya (University of Kalyani)
-
-B.Sc. Computer Science
-2019 – 2022
-Grade: 8 / 10
-Activities & Societies: Web Development & Design
-
-Key Focus Areas & Skills:
-Data Structures & Algorithms, Web Development (HTML, CSS, JavaScript, PHP), Back-end Development, SQL, Software Engineering, Java, C/C++, Android Studio, Responsive Web Design, AWS basics, Testing & Debugging.
-
-Government College of Engineering & Textile Technology, Berhampore (GCETTB)
-
-B.Tech in Textile Technology (MAKAUT / WBUT)
-2021 – 2025
-Grade: 8 / 10
-
-Core Learning Areas:
-Yarn Manufacturing (Blowroom, Carding, Drawframe, Speed Frame, Ring Frame), Textile Testing, Fabric Manufacturing, Dyeing & Colouration, Fabric & Yarn Testing, Textile Machinery, Basic Electronics, Microcontrollers (8051), Engineering Economics, Theory of Machines.
-
-Kalyani Central Model School (KCMS)
-
-Higher Secondary (Science)
-2017 – 2019
-Grade: A+
-Activities & Societies: Sports Teams, Theatre Club
-
-St. Stephen’s School, Dum Dum
-
-ICSE – Secondary Examination
-2015 – 2017
-Grade: A+
-Activities & Societies: Sports, Theatre Club, Debate
-
-Convent of Jesus & Mary (CJM), Ranaghat
-
-Middle School – General Studies
-2007 – 2015
-Grade: A+
-Activities & Societies: Sports, Extra-curricular Activities
+I am actively engaged in **ML experimentation**, **data analysis**, and **application development**, using tools and technologies such as **Python, Java, Android Studio, PHP, SQL**, and modern **ML frameworks**. My interests lie in developing **scalable systems** that integrate **AI, analytics, and software engineering** for practical and impactful outcomes.
 
 ---
 
@@ -79,7 +29,7 @@ Activities & Societies: Sports, Extra-curricular Activities
 </td>
 <td>
 <b>M.Sc. Data Science</b><br>
-University of Kalyani <br>
+University of Kalyani<br>
 <i>2024 – 2026</i>
 </td>
 </tr>
@@ -128,16 +78,44 @@ MAKAUT (WBUT)
 
 ---
 
-## 🧠 AI / Data Science Stack
+## 🧠 Programming Languages
 <p align="center">
-  <img src="https://skillicons.dev/icons?i=python,tensorflow,pytorch,sklearn,numpy,pandas,jupyter,opencv" />
+  <img src="https://skillicons.dev/icons?i=python,java,c,cpp,php,js" />
 </p>
 
 ---
 
-## 💻 Development Stack
+## 🧠 AI / Machine Learning & Data Science
 <p align="center">
-  <img src="https://skillicons.dev/icons?i=androidstudio,java,php,js,react,nodejs,mysql,mongodb,git,linux" />
+  <img src="https://skillicons.dev/icons?i=tensorflow,pytorch,sklearn,numpy,pandas,jupyter,opencv" />
+</p>
+
+---
+
+## 💻 Application & Web Development
+<p align="center">
+  <img src="https://skillicons.dev/icons?i=androidstudio,react,nodejs,html,css" />
+</p>
+
+---
+
+## 🗄️ Databases & Backend
+<p align="center">
+  <img src="https://skillicons.dev/icons?i=mysql,mongodb" />
+</p>
+
+---
+
+## ☁️ Cloud & Platforms
+<p align="center">
+  <img src="https://skillicons.dev/icons?i=aws" />
+</p>
+
+---
+
+## 🛠️ Tools & Systems
+<p align="center">
+  <img src="https://skillicons.dev/icons?i=git,github,linux,postman" />
 </p>
 
 ---
