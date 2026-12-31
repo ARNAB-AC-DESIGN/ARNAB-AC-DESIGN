@@ -1,0 +1,184 @@
+<svg width="1200" height="320" viewBox="0 0 1200 320" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <clipPath id="heroClip">
+      <rect width="1200" height="320" rx="24"/>
+    </clipPath>
+    <clipPath id="cardClip">
+      <rect x="80" y="34" width="1040" height="252" rx="28"/>
+    </clipPath>
+
+    <linearGradient id="winterSky" x1="0" y1="0" x2="1200" y2="320" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#050B18"/>
+      <stop offset="50%" stop-color="#0B1730"/>
+      <stop offset="100%" stop-color="#071124"/>
+    </linearGradient>
+
+    <linearGradient id="glassFill" x1="80" y1="34" x2="1120" y2="286" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#FFFFFF" stop-opacity="0.14"/>
+      <stop offset="45%" stop-color="#BAE6FD" stop-opacity="0.06"/>
+      <stop offset="100%" stop-color="#FFFFFF" stop-opacity="0.03"/>
+    </linearGradient>
+
+    <linearGradient id="glassBorder" x1="80" y1="34" x2="1120" y2="286" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#FFFFFF" stop-opacity="0.55"/>
+      <stop offset="35%" stop-color="#38BDF8" stop-opacity="0.32"/>
+      <stop offset="70%" stop-color="#818CF8" stop-opacity="0.22"/>
+      <stop offset="100%" stop-color="#FFFFFF" stop-opacity="0.12"/>
+    </linearGradient>
+
+    <linearGradient id="topSpec" x1="160" y1="35" x2="1040" y2="35" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#FFFFFF" stop-opacity="0"/>
+      <stop offset="50%" stop-color="#FFFFFF" stop-opacity="0.75"/>
+      <stop offset="100%" stop-color="#FFFFFF" stop-opacity="0"/>
+    </linearGradient>
+
+    <linearGradient id="dividerGrad" x1="200" y1="214" x2="1000" y2="214" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#38BDF8" stop-opacity="0"/>
+      <stop offset="50%" stop-color="#E0F2FE" stop-opacity="0.28"/>
+      <stop offset="100%" stop-color="#38BDF8" stop-opacity="0"/>
+    </linearGradient>
+
+    <linearGradient id="titleGrad" x1="350" y1="100" x2="850" y2="165" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#FFFFFF"/>
+      <stop offset="60%" stop-color="#E0F2FE"/>
+      <stop offset="100%" stop-color="#7DD3FC"/>
+    </linearGradient>
+
+    <linearGradient id="sheenGrad" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#FFFFFF" stop-opacity="0"/>
+      <stop offset="50%" stop-color="#FFFFFF" stop-opacity="0.10"/>
+      <stop offset="100%" stop-color="#FFFFFF" stop-opacity="0"/>
+    </linearGradient>
+
+    <filter id="auroraBlur" x="-30%" y="-30%" width="160%" height="160%">
+      <feGaussianBlur stdDeviation="52"/>
+    </filter>
+    <filter id="bokehBlur" x="-50%" y="-50%" width="200%" height="200%">
+      <feGaussianBlur stdDeviation="3.5"/>
+    </filter>
+    <filter id="softGlow" x="-50%" y="-50%" width="200%" height="200%">
+      <feGaussianBlur stdDeviation="2.5" result="blur"/>
+      <feMerge>
+        <feMergeNode in="blur"/>
+        <feMergeNode in="SourceGraphic"/>
+      </feMerge>
+    </filter>
+  </defs>
+
+  <style>
+    @keyframes floatA {
+      0%, 100% { transform: translate(0px, 0px) scale(1); }
+      50% { transform: translate(45px, -20px) scale(1.08); }
+    }
+    @keyframes floatB {
+      0%, 100% { transform: translate(0px, 0px) scale(1); }
+      50% { transform: translate(-40px, 24px) scale(1.06); }
+    }
+    @keyframes snowA {
+      0% { transform: translate(0px, -20px); opacity: 0; }
+      12% { opacity: 0.85; }
+      88% { opacity: 0.75; }
+      100% { transform: translate(42px, 345px); opacity: 0; }
+    }
+    @keyframes snowB {
+      0% { transform: translate(0px, -20px); opacity: 0; }
+      15% { opacity: 0.55; }
+      85% { opacity: 0.5; }
+      100% { transform: translate(-30px, 345px); opacity: 0; }
+    }
+    @keyframes sheenMove {
+      0% { transform: translateX(-400px) skewX(-22deg); }
+      100% { transform: translateX(1400px) skewX(-22deg); }
+    }
+    @keyframes pulseDot {
+      0%, 100% { opacity: 1; }
+      50% { opacity: 0.35; }
+    }
+    .orb1 { animation: floatA 12s ease-in-out infinite; }
+    .orb2 { animation: floatB 15s ease-in-out infinite; }
+    .orb3 { animation: floatA 18s ease-in-out infinite reverse; }
+    .sheen { animation: sheenMove 9s ease-in-out infinite; }
+    .pulse { animation: pulseDot 2.4s ease-in-out infinite; }
+
+    .s1 { animation: snowA 8s linear infinite; }
+    .s2 { animation: snowB 11s linear infinite; animation-delay: -3s; }
+    .s3 { animation: snowA 9.5s linear infinite; animation-delay: -6s; }
+    .s4 { animation: snowB 13s linear infinite; animation-delay: -1.5s; }
+    .s5 { animation: snowA 7.5s linear infinite; animation-delay: -4.2s; }
+    .s6 { animation: snowB 10.5s linear infinite; animation-delay: -7.8s; }
+    .s7 { animation: snowA 12s linear infinite; animation-delay: -2.4s; }
+    .s8 { animation: snowB 8.8s linear infinite; animation-delay: -5.5s; }
+    .s9 { animation: snowA 14s linear infinite; animation-delay: -9s; }
+    .s10 { animation: snowB 9.2s linear infinite; animation-delay: -0.8s; }
+    .s11 { animation: snowA 11.5s linear infinite; animation-delay: -6.7s; }
+    .s12 { animation: snowB 7.8s linear infinite; animation-delay: -3.9s; }
+
+    .font-ui { font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif; }
+    .font-mono { font-family: 'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace; }
+  </style>
+
+  <g clip-path="url(#heroClip)">
+    <rect width="1200" height="320" fill="url(#winterSky)"/>
+
+    <g filter="url(#auroraBlur)">
+      <ellipse class="orb1" cx="230" cy="80" rx="230" ry="115" fill="#0EA5E9" fill-opacity="0.42"/>
+      <ellipse class="orb2" cx="950" cy="250" rx="250" ry="120" fill="#2563EB" fill-opacity="0.42"/>
+      <ellipse class="orb3" cx="620" cy="40" rx="210" ry="95" fill="#818CF8" fill-opacity="0.30"/>
+      <ellipse class="orb1" cx="980" cy="60" rx="160" ry="85" fill="#38BDF8" fill-opacity="0.28"/>
+      <ellipse class="orb2" cx="190" cy="270" rx="180" ry="90" fill="#06B6D4" fill-opacity="0.25"/>
+    </g>
+
+    <g filter="url(#bokehBlur)">
+      <circle class="s2" cx="130" cy="0" r="4.5" fill="#BAE6FD"/>
+      <circle class="s4" cx="390" cy="0" r="5" fill="#E0F2FE"/>
+      <circle class="s6" cx="720" cy="0" r="4.2" fill="#7DD3FC"/>
+      <circle class="s9" cx="1040" cy="0" r="5.2" fill="#BAE6FD"/>
+      <circle class="s11" cx="880" cy="0" r="4" fill="#E0F2FE"/>
+    </g>
+
+    <g>
+      <circle class="s1" cx="65" cy="0" r="2.2" fill="#FFFFFF"/>
+      <circle class="s3" cx="215" cy="0" r="1.8" fill="#E0F2FE"/>
+      <circle class="s5" cx="310" cy="0" r="2.5" fill="#FFFFFF"/>
+      <circle class="s7" cx="485" cy="0" r="1.7" fill="#BAE6FD"/>
+      <circle class="s8" cx="590" cy="0" r="2.3" fill="#FFFFFF"/>
+      <circle class="s10" cx="680" cy="0" r="1.6" fill="#E0F2FE"/>
+      <circle class="s12" cx="810" cy="0" r="2.4" fill="#FFFFFF"/>
+      <circle class="s1" cx="945" cy="0" r="1.9" fill="#BAE6FD"/>
+      <circle class="s5" cx="1115" cy="0" r="2.2" fill="#FFFFFF"/>
+      <circle class="s7" cx="1165" cy="0" r="1.6" fill="#E0F2FE"/>
+    </g>
+
+    <rect x="80" y="34" width="1040" height="252" rx="28" fill="#091326" fill-opacity="0.44"/>
+    <rect x="80" y="34" width="1040" height="252" rx="28" fill="url(#glassFill)"/>
+
+    <g clip-path="url(#cardClip)">
+      <rect class="sheen" x="0" y="0" width="220" height="320" fill="url(#sheenGrad)"/>
+    </g>
+
+    <rect x="80" y="34" width="1040" height="252" rx="28" fill="none" stroke="url(#glassBorder)" stroke-width="1.4"/>
+    <line x1="160" y1="35" x2="1040" y2="35" stroke="url(#topSpec)" stroke-width="1.4"/>
+
+    <rect x="462" y="56" width="276" height="28" rx="14" fill="#FFFFFF" fill-opacity="0.08" stroke="#FFFFFF" stroke-opacity="0.18" stroke-width="1"/>
+    <circle class="pulse" cx="484" cy="70" r="4" fill="#34D399" filter="url(#softGlow)"/>
+    <text x="610" y="74" text-anchor="middle" class="font-mono" font-size="11.5" font-weight="600" letter-spacing="1.6" fill="#E0F2FE">OPEN FOR COLLABORATION</text>
+
+    <text x="600" y="144" text-anchor="middle" class="font-ui" font-size="48" font-weight="700" letter-spacing="-0.5" fill="url(#titleGrad)">Arnab Chakraborty</text>
+    <text x="600" y="182" text-anchor="middle" class="font-ui" font-size="17" font-weight="500" letter-spacing="0.4" fill="#BAE6FD">Multi-Disciplinary Engineer  •  AI/ML  •  Data Science  •  Textile Tech</text>
+
+    <line x1="200" y1="208" x2="1000" y2="208" stroke="url(#dividerGrad)" stroke-width="1"/>
+
+    <rect x="170" y="228" width="260" height="32" rx="16" fill="#FFFFFF" fill-opacity="0.06" stroke="#38BDF8" stroke-opacity="0.25" stroke-width="1"/>
+    <text x="300" y="248" text-anchor="middle" class="font-ui" font-size="13" font-weight="500" fill="#E0F2FE">From-Scratch Deep Learning</text>
+
+    <rect x="450" y="228" width="300" height="32" rx="16" fill="#FFFFFF" fill-opacity="0.06" stroke="#818CF8" stroke-opacity="0.28" stroke-width="1"/>
+    <text x="600" y="248" text-anchor="middle" class="font-ui" font-size="13" font-weight="500" fill="#E0F2FE">Full-Stack &amp; Shopify Systems</text>
+
+    <rect x="770" y="228" width="260" height="32" rx="16" fill="#FFFFFF" fill-opacity="0.06" stroke="#38BDF8" stroke-opacity="0.25" stroke-width="1"/>
+    <text x="900" y="248" text-anchor="middle" class="font-ui" font-size="13" font-weight="500" fill="#E0F2FE">Smart Textile Engineering</text>
+
+    <circle class="s3" cx="150" cy="0" r="2.1" fill="#FFFFFF" fill-opacity="0.8"/>
+    <circle class="s8" cx="1050" cy="0" r="2.3" fill="#FFFFFF" fill-opacity="0.8"/>
+    <circle class="s10" cx="540" cy="0" r="1.5" fill="#E0F2FE" fill-opacity="0.7"/>
+  </g>
+</svg>
