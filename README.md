@@ -12,11 +12,8 @@
 
 <!-- ===================== QUICK ACTION BAR ===================== -->
 <p align="center">
-  <a href="https://github.com/ARNAB-AC-DESIGN/ARNAB-AC-DESIGN/blob/main/Resume_ArnabChakraborty.pdf">
-    <img src="https://img.shields.io/badge/Resume-0A66C2?style=for-the-badge&logo=adobeacrobatreader&logoColor=white" alt="View Resume" />
-  </a>
   <a href="https://linkedin.com/in/arnab-chakraborty-b9101a208">
-    <img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" />
+    <img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge" alt="LinkedIn" />
   </a>
   <a href="mailto:arnabchakraborty.ac50@gmail.com">
     <img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" />
@@ -31,7 +28,9 @@
     <img src="https://hits.sh/github.com/ARNAB-AC-DESIGN/ARNAB-AC-DESIGN.svg?style=flat-square&label=Profile%20Views&color=0A66C2&labelColor=1E293B" alt="Profile Views" />
   </a>
   <img src="https://img.shields.io/badge/Status-Open%20for%20Collaboration-2E8B57?style=flat-square" alt="Open for Collaboration" />
-  <img src="https://img.shields.io/badge/Focus-AI%20%7C%20Data%20%7C%20Smart%20Manufacturing-00B4D8?style=flat-square" alt="Focus" />
+  <a href="https://www.ettfae2027.org/">
+    <img src="https://img.shields.io/badge/GCETTB%20ETTFAE%202027-Web%20Dev%20%26%20Organizing%20Member-00B4D8?style=flat-square" alt="GCETTB ETTFAE 2027" />
+  </a>
 </p>
 
 <br/>
@@ -55,7 +54,7 @@ I am a **multi-disciplinary engineer** working at the intersection of **Data Sci
         <img src="https://api.iconify.design/lucide/cpu.svg?color=%2300B4D8" width="15" height="15" alt="AI icon" />&nbsp;
         <b>AI &amp; Applied Data Science</b> — From-scratch deep learning, computer vision, and hybrid RAG systems<br/><br/>
         <img src="https://api.iconify.design/lucide/code.svg?color=%2300B4D8" width="15" height="15" alt="Code icon" />&nbsp;
-        <b>Production Software</b> — Full-stack web portals, e-commerce platforms, Shopify apps, and Android systems<br/><br/>
+        <b>Production Software</b> — Full-stack conference &amp; e-commerce platforms, Shopify apps, and Android systems<br/><br/>
         <img src="https://api.iconify.design/lucide/layers.svg?color=%2300B4D8" width="15" height="15" alt="Textile icon" />&nbsp;
         <b>Smart Textile Tech</b> — Automated defect inspection, textile testing, and process optimization<br/><br/>
         <img src="https://api.iconify.design/lucide/bar-chart-2.svg?color=%2300B4D8" width="15" height="15" alt="Analytics icon" />&nbsp;
@@ -71,7 +70,7 @@ I am a **multi-disciplinary engineer** working at the intersection of **Data Sci
         <img src="https://api.iconify.design/lucide/flask-conical.svg?color=%2300B4D8" width="15" height="15" alt="Research icon" />&nbsp;
         <b>Research Collaborations</b> in deep learning, computer vision, and industrial ML<br/><br/>
         <img src="https://api.iconify.design/lucide/building.svg?color=%2300B4D8" width="15" height="15" alt="Industry icon" />&nbsp;
-        <b>Industry &amp; Institutional Projects</b> bridging software engineering and manufacturing<br/><br/>
+        <b>Industry &amp; Conference Projects</b> bridging software engineering and manufacturing<br/><br/>
         <img src="https://api.iconify.design/lucide/lightbulb.svg?color=%2300B4D8" width="15" height="15" alt="Consulting icon" />&nbsp;
         <b>Technical Consulting</b> for full-stack architecture, data pipelines, and e-commerce<br/><br/>
         <img src="https://api.iconify.design/lucide/rocket.svg?color=%2300B4D8" width="15" height="15" alt="Startups icon" />&nbsp;
@@ -86,17 +85,20 @@ I am a **multi-disciplinary engineer** working at the intersection of **Data Sci
 <!-- ===================== FEATURED PROJECTS ===================== -->
 <h2>
   <img src="https://api.iconify.design/lucide/folder-git-2.svg?color=%230A66C2" width="22" height="22" alt="Projects icon" />
-  &nbsp;Featured Projects — Company, Organization &amp; Academic
+  &nbsp;Featured Projects — Company, Conference &amp; Academic
 </h2>
 
 <table>
-  <!-- Row 1: Company & Commercial -->
+  <!-- Row 1: Company & Client Commercial -->
   <tr>
     <td width="50%" valign="top">
       <p>
         <img src="https://api.iconify.design/lucide/shopping-bag.svg?color=%230A66C2" width="16" height="16" alt="E-commerce icon" />&nbsp;
         <b><a href="https://www.snmtextiles.com">SNM Textiles E-Commerce Platform</a></b><br/>
         <img src="https://img.shields.io/badge/Company%20%2F%20Live-2E8B57?style=flat-square" alt="Company Project" />
+        <a href="https://www.snmtextiles.com">
+          <img src="https://img.shields.io/badge/Visit%20Site-0A66C2?style=flat-square" alt="Visit SNM Textiles" />
+        </a>
       </p>
       <p>
         End-to-end textile e-commerce web platform engineered with custom Apache clean-URL routing, catalog and order endpoints, caching rules, and integrated Razorpay payments.
@@ -110,36 +112,42 @@ I am a **multi-disciplinary engineer** working at the intersection of **Data Sci
     </td>
     <td width="50%" valign="top">
       <p>
-        <img src="https://api.iconify.design/lucide/layout-dashboard.svg?color=%230A66C2" width="16" height="16" alt="SaaS icon" />&nbsp;
-        <b><a href="https://github.com/ARNAB-AC-DESIGN?tab=repositories">COD-Master — Shopify Form Designer</a></b><br/>
-        <img src="https://img.shields.io/badge/Commercial%20%2F%20SaaS-0A66C2?style=flat-square" alt="Commercial Project" />
+        <img src="https://api.iconify.design/lucide/layout-dashboard.svg?color=%230A66C2" width="16" height="16" alt="Shopify App icon" />&nbsp;
+        <b><a href="https://sp.wingscodforms.com/demo">Wings COD Forms — Shopify App</a></b><br/>
+        <img src="https://img.shields.io/badge/Client%20%E2%80%A2%20Wings%20Marketing%20%26%20Finance-0A66C2?style=flat-square" alt="Wings Marketing and Finance" />
+        <a href="https://sp.wingscodforms.com/demo">
+          <img src="https://img.shields.io/badge/Live%20Demo-2E8B57?style=flat-square" alt="Live Demo" />
+        </a>
       </p>
       <p>
-        Custom Shopify merchant application for visually designing, customizing, and embedding high-conversion cash-on-delivery checkout forms directly inside storefronts.
+        Custom Shopify application developed for <b>Wings Marketing and Finance</b> to visually design, configure, and embed high-conversion cash-on-delivery order forms directly inside Shopify storefronts.
       </p>
       <p>
+        <img src="https://img.shields.io/badge/Shopify-7AB55C?style=flat-square&logo=shopify&logoColor=white" alt="Shopify" />
         <img src="https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white" alt="TypeScript" />
         <img src="https://img.shields.io/badge/React%20Router-CA4245?style=flat-square&logo=reactrouter&logoColor=white" alt="React Router" />
-        <img src="https://img.shields.io/badge/Shopify%20Polaris-7AB55C?style=flat-square&logo=shopify&logoColor=white" alt="Shopify Polaris" />
       </p>
     </td>
   </tr>
 
-  <!-- Row 2: Organization & Institutional -->
+  <!-- Row 2: Conference & Applied GenAI -->
   <tr>
     <td width="50%" valign="top">
       <p>
-        <img src="https://api.iconify.design/lucide/landmark.svg?color=%230A66C2" width="16" height="16" alt="Institution icon" />&nbsp;
-        <b><a href="https://github.com/ARNAB-AC-DESIGN?tab=repositories">GCETTB Institutional Notice &amp; Tender Portal</a></b><br/>
-        <img src="https://img.shields.io/badge/Organization%20%2F%20College-0077B6?style=flat-square" alt="Organization Project" />
+        <img src="https://api.iconify.design/lucide/calendar.svg?color=%230A66C2" width="16" height="16" alt="Conference icon" />&nbsp;
+        <b><a href="https://www.ettfae2027.org/">GCETTB ETTFAE 2027 — Official Website</a></b><br/>
+        <img src="https://img.shields.io/badge/Website%20Developer%20%26%20Organizing%20Member-0077B6?style=flat-square" alt="Website Developer and Organizing Member" />
+        <a href="https://www.ettfae2027.org/">
+          <img src="https://img.shields.io/badge/Live%20Site-2E8B57?style=flat-square" alt="Visit ETTFAE 2027" />
+        </a>
       </p>
       <p>
-        Institutional web portal built with a dynamic admin-managed notice and tender publishing workflow, configurable footer management, and official college branding.
+        Official conference web platform for <b>ETTFAE 2027</b> at GCETT Berhampore—developed the website end-to-end and contributing as an <b>Organizing Member</b> for event operations and digital coordination.
       </p>
       <p>
         <img src="https://img.shields.io/badge/PHP-777BB4?style=flat-square&logo=php&logoColor=white" alt="PHP" />
-        <img src="https://img.shields.io/badge/MySQLi-4479A1?style=flat-square&logo=mysql&logoColor=white" alt="MySQLi" />
-        <img src="https://img.shields.io/badge/Admin%20CMS-1E293B?style=flat-square" alt="Admin CMS" />
+        <img src="https://img.shields.io/badge/MySQL-4479A1?style=flat-square&logo=mysql&logoColor=white" alt="MySQL" />
+        <img src="https://img.shields.io/badge/Tailwind%20CSS-06B6D4?style=flat-square&logo=tailwindcss&logoColor=white" alt="Tailwind CSS" />
       </p>
     </td>
     <td width="50%" valign="top">
@@ -160,7 +168,7 @@ I am a **multi-disciplinary engineer** working at the intersection of **Data Sci
     </td>
   </tr>
 
-  <!-- Row 3: College & Deep Learning Research -->
+  <!-- Row 3: Deep Learning Research -->
   <tr>
     <td width="50%" valign="top">
       <p>
@@ -269,7 +277,7 @@ I am a **multi-disciplinary engineer** working at the intersection of **Data Sci
       <b>Web &amp; Mobile Dev</b>
     </td>
     <td>
-      <img src="https://skillicons.dev/icons?i=androidstudio,react,nodejs,html,css&perline=8" alt="Web and Mobile" />
+      <img src="https://skillicons.dev/icons?i=androidstudio,react,nodejs,tailwind,html,css&perline=8" alt="Web and Mobile" />
     </td>
   </tr>
   <tr>
@@ -351,11 +359,6 @@ I am a **multi-disciplinary engineer** working at the intersection of **Data Sci
   <img src="https://api.iconify.design/lucide/trending-up.svg?color=%230A66C2" width="22" height="22" alt="Analytics icon" />
   &nbsp;GitHub Analytics
 </h2>
-
-<p align="center">
-  <img height="170" src="https://github-readme-stats.vercel.app/api?username=ARNAB-AC-DESIGN&show_icons=true&theme=transparent&title_color=0A66C2&icon_color=00B4D8&text_color=7D8590&hide_border=true" alt="GitHub Stats" />
-  <img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=ARNAB-AC-DESIGN&layout=compact&theme=transparent&title_color=0A66C2&text_color=7D8590&hide_border=true" alt="Top Languages" />
-</p>
 
 <p align="center">
   <img src="https://github-readme-streak-stats.herokuapp.com/?user=ARNAB-AC-DESIGN&theme=transparent&ring=0A66C2&fire=00B4D8&currStreakLabel=0A66C2&sideLabels=7D8590&currStreakNum=0A66C2&sideNums=7D8590&dates=7D8590&hide_border=true" alt="GitHub Streak" />
